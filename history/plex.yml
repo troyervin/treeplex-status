@@ -1,7 +1,7 @@
 url: https://plex.treeplex.ca/web/index.html
-status: up
-code: 200
-responseTime: 277
-lastUpdated: 2026-12-11T11:53:35.184Z
+status: down
+code: 502
+responseTime: 111
+lastUpdated: 2026-12-12T11:03:24.491Z
 startTime: 2025-11-22T18:41:48.208Z
 generator: Upptime <https://github.com/upptime/upptime>
